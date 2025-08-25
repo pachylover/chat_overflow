@@ -1,0 +1,1 @@
+const config={type:Phaser.AUTO,width:800,height:600,parent:"game-container",physics:{default:"arcade",arcade:{debug:!1}},scene:{preload:preload,create:create,update:update},backgroundColor:"#3498db",scale:{mode:Phaser.Scale.FIT,autoCenter:Phaser.Scale.CENTER_BOTH}};

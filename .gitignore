@@ -1,0 +1,4 @@
+# phaser js 기본 무시 파일
+
+node_modules/
+dist/
